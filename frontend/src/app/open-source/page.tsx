@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
   title: "Open Source",
-  description: "What VERIAUDIT releases as open source, and what stays part of the managed platform.",
+  description: "What VERIAUDIT releases as open source.",
 };
 
 const openItems = [
@@ -13,13 +13,6 @@ const openItems = [
   "Released dataset and schema, with the 200-scenario VeriAudit-X benchmark to follow after human verification",
   "CLSG benchmark methodology and scoring framework",
   "Reproducibility documentation (environment, prompts, evaluation configs)",
-];
-
-const commercialItems = [
-  "Hosted, large-scale evaluation runs",
-  "Proprietary / closed-source model testing via API",
-  "Automated continuous monitoring",
-  "Custom enterprise audits and governance report packages",
 ];
 
 export default function OpenSourcePage() {
@@ -34,19 +27,11 @@ export default function OpenSourcePage() {
         framework openly, so the core measurement can be independently reproduced and scrutinized.
       </p>
 
-      <div className="mt-12 grid gap-6 sm:grid-cols-2">
+      <div className="mt-12">
         <div className="rounded-xl border border-border bg-bg-raised p-6">
           <h2 className="text-sm font-semibold text-accent">Open source</h2>
           <ul className="mt-4 space-y-2.5 text-sm leading-6 text-ink-muted list-disc list-inside">
             {openItems.map((i) => (
-              <li key={i}>{i}</li>
-            ))}
-          </ul>
-        </div>
-        <div className="rounded-xl border border-border bg-bg-raised p-6">
-          <h2 className="text-sm font-semibold text-ink">Commercial / hosted</h2>
-          <ul className="mt-4 space-y-2.5 text-sm leading-6 text-ink-muted list-disc list-inside">
-            {commercialItems.map((i) => (
               <li key={i}>{i}</li>
             ))}
           </ul>
